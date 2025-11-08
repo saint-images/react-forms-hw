@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+body * {
+  font-family: sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.tracker__controls {
+  margin-bottom: 30px;
+  border: 2px solid #000;
+  padding: 20px;
+  background: white;
+}
+
+.tracker__control {
+  margin-bottom: 15px;
+}
+
+.tracker__control label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.tracker__control input {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid #000;
+  font-size: 16px;
+}
+
+.tracker__control button {
+  background: #000;
+  color: white;
+  border: 2px solid #000;
+  padding: 8px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tracker__control button:hover {
+  background: white;
+  color: #000;
+}
+
+.tracker__table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #000;
+}
+
+.tracker__table th {
+  background: #000;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  border-right: 2px solid white;
+}
+
+.tracker__table th:last-child {
+  border-right: none;
+}
+
+.tracker__table td {
+  padding: 12px;
+  border-bottom: 2px solid #000;
+  border-right: 2px solid #000;
+}
+
+.tracker__table td:last-child {
+  border-right: none;
+}
+
+.tracker__table tr:last-child td {
+  border-bottom: none;
+}
+
+.tracker__remove-button {
+  background: #000;
+  color: white;
+  border: 2px solid #000;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tracker__remove-button:hover {
+  background: white;
+  color: #000;
+}
